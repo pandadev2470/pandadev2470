@@ -89,10 +89,13 @@
 <td colspan="2" align="center" valign="top"><a href="https://cinevanta.ai"><img src="assets/cinevanta.png" alt="Cinevanta.ai creative studio" width="100%"></a></td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top"><h3 align="center">Cinevanta.ai</h3>AI-powered creative studio for generating, editing, branding, and exporting videos, images, and voice-overs</td>
+<td colspan="2" align="center" valign="top"><h3 align="center">Cinevanta.ai</h3>AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
 </tr>
 <tr>
 <td colspan="2" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Cinevanta.ai"></a></td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• AI Video, AI Image, AI Voice &amp; AI Music studios with AI Director shot planning and 350+ prompt ideas<br>• Multi-track video editor with Fix with AI, animated captions, NLE/EDL export &amp; CSV batch versions<br>• Quick tools (Smart Clipper, Remove silences, Split into scenes, Translate &amp; dub) plus Brand Kits, Client Reviews &amp; Creator Hub<br>• Credit packs with live quotes, MFA, OAuth login &amp; super-admin Control Center<br><br><strong>Stack:</strong> Python, Alembic, React, Node.js, FFmpeg, PostgreSQL, Redis, Cloudflare R2, S3 Storage, OpenRouter, Stripe, Render</td>
 </tr>
 <tr>
 <td align="center" valign="top"><a href="https://vulnhawk.app"><img src="./assets/VulnHawk_Demo_img.png" alt="VulnHawk security dashboard" width="100%"></a></td>
