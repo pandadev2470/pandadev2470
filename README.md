@@ -7,7 +7,6 @@
 <!-- Five rotating welcome messages replace the previous static headline. -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Building+Ideas+Into+Digital+Reality.%3BTurning+Vision+Into+Working+Software.%3BCreating+Smarter+Digital+Experiences.%3BEngineering+Solutions+That+Make+an+Impact.%3BFrom+Imagination+to+Innovation." alt="PandaDev animated welcome message" width="100%" />
 
-
 <img src="https://img.shields.io/badge/Software-Development-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Software Development" />
 <img src="https://img.shields.io/badge/AI_%26-Automation-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="AI and Automation" />
 <img src="https://img.shields.io/badge/Developer-Tools-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Developer Tools" />
@@ -75,7 +74,6 @@
 <details open>
 <summary>Show / Hide Featured Applications</summary>
 
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Software+Built+for+Real+Problems%3BIntelligent+Digital+Experiences%3BSecure+%26+Scalable+Applications%3BInnovative+Web+Platforms%3BTurning+Concepts+Into+Products" alt="Featured Applications animated highlights" width="100%" />
@@ -89,7 +87,7 @@
 <td colspan="3" align="center" valign="top"><h3 align="center">Cinevanta.ai</h3>AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
 </tr>
 <tr>
-<td colspan="3" align="center" valign="top"><a href="https://cinevanta.ai"><img src="assets/cinevanta.png" alt="Cinevanta.ai creative studio" width="48%"></a></td>
+<td colspan="3" align="center" valign="top"><a href="https://cinevanta.ai"><img src="assets/cinevanta.png" alt="Cinevanta.ai creative studio" width="100%" height="340"></a></td>
 </tr>
 <tr>
 <td colspan="3" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Cinevanta.ai"></a></td>
@@ -99,22 +97,22 @@
 </tr>
 <tr>
 <td width="48%" align="center" valign="top"><h3 align="center">VulnHawk</h3>Web security scanning, repository audits &amp; monitoring</td>
-<td width="4%"></td>
+<td width="4%" align="center" valign="middle">&nbsp;</td>
 <td width="48%" align="center" valign="top"><h3 align="center">GameHubJS</h3>Free browser games &amp; community features</td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="top"><a href="https://vulnhawk.app"><img src="./assets/VulnHawk_Demo_img.png" alt="VulnHawk security dashboard" width="100%"></a></td>
-<td width="4%"></td>
+<td width="4%" align="center" valign="middle">&nbsp;</td>
 <td width="48%" align="center" valign="top"><a href="https://www.gamehubjs.com/"><img src="assets/GameHubJS_Demo.png" alt="GameHubJS games dashboard" width="100%"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch VulnHawk"></a></td>
-<td width="4%"></td>
+<td width="4%" align="center" valign="middle">&nbsp;</td>
 <td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch GameHubJS"></a></td>
 </tr>
 <tr>
 <td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• 83 security checks; OWASP Top 10:2025<br>• GitHub audits, scan comparisons &amp; compliance mapping<br>• Seven report formats, scheduled scans &amp; SSL/uptime alerts<br>• MFA, PWA &amp; worker monitoring<br><br><strong>Stack:</strong> Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite, Jinja2, Tailwind, APScheduler, Stripe, Resend, Render</td>
-<td width="4%"></td>
+<td width="4%" align="center" valign="middle">&nbsp;</td>
 <td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• 60+ browser games with leaderboards &amp; achievements<br>• Google OAuth, 2FA, chat &amp; tournaments<br>• Favorites, administration &amp; donations<br>• Six languages, RTL &amp; PWA<br><br><strong>Stack:</strong> Python, Flask, Jinja2, SQLAlchemy, PostgreSQL, SQLite, SocketIO, Redis, Canvas, Three.js, Stripe, Resend</td>
 </tr>
 </tbody>
@@ -129,7 +127,6 @@
 
 <details open>
 <summary>Show / Hide Featured Tools</summary>
-
 
 <div align="center">
 
@@ -151,9 +148,9 @@
 <td width="33%" align="center" valign="top"><h3 align="center">Terminal Studio</h3>Practice Linux commands safely in a simulated terminal with 40+ commands, a virtual filesystem, guided lessons, challenges, and command previews. Explore files, save checkpoints, and learn without running real system commands.</td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="bottom"><a href="https://schemacraft-pandadev.onrender.com"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&logo=googlechrome&logoColor=07110e" alt="Launch SchemaCraft"></a></td>
-<td width="33%" align="center" valign="bottom"><a href="https://devtools-pandadev.onrender.com"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&logo=googlechrome&logoColor=07110e" alt="Launch Dev Tools"></a></td>
-<td width="33%" align="center" valign="bottom"><a href="https://terminalstudio-pandadev.onrender.com"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&logo=googlechrome&logoColor=07110e" alt="Launch Terminal Studio"></a></td>
+<td width="33%" align="center" valign="bottom"><a href="https://schemacraft-pandadev.onrender.com"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch SchemaCraft"></a></td>
+<td width="33%" align="center" valign="bottom"><a href="https://devtools-pandadev.onrender.com"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Dev Tools"></a></td>
+<td width="33%" align="center" valign="bottom"><a href="https://terminalstudio-pandadev.onrender.com"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Terminal Studio"></a></td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://python-academy-pandadev.onrender.com"><img src="assets/PythonAcademy.png" alt="Python Academy application preview" width="100%"></a></td>
@@ -166,9 +163,9 @@
 <td width="33%" align="center" valign="top"><h3 align="center">Data Visualization Tool</h3>Turn CSV and Excel spreadsheets into interactive dashboards with seven chart types, searchable tables, filters, and data-quality insights. Export charts and reports while keeping spreadsheet data in your browser.</td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="bottom"><a href="https://python-academy-pandadev.onrender.com"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&logo=googlechrome&logoColor=07110e" alt="Launch Python Academy"></a></td>
-<td width="33%" align="center" valign="bottom"><a href="https://pdf-toolkit-1cwa.onrender.com/"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&logo=googlechrome&logoColor=07110e" alt="Launch PDF Toolkit"></a></td>
-<td width="33%" align="center" valign="bottom"><a href="https://data-visualization-tool-j92b.onrender.com/"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&logo=googlechrome&logoColor=07110e" alt="Launch Data Visualization Tool"></a></td>
+<td width="33%" align="center" valign="bottom"><a href="https://python-academy-pandadev.onrender.com"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Python Academy"></a></td>
+<td width="33%" align="center" valign="bottom"><a href="https://pdf-toolkit-1cwa.onrender.com/"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch PDF Toolkit"></a></td>
+<td width="33%" align="center" valign="bottom"><a href="https://data-visualization-tool-j92b.onrender.com/"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Data Visualization Tool"></a></td>
 </tr>
 </tbody>
 </table>
@@ -263,9 +260,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com?user=pandadev2470&theme=dark&hide_border=true&background=0d1117&ring=00ff9d&fire=00ff9d&currStreakLabel=00ff9d&sideLabels=e6fff5&dates=9ab8ac" alt="PandaDev GitHub commit streak" />
 </a>
 
-
 </div>
-
 
 <div align="center">
 
