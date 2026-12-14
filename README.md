@@ -40,7 +40,7 @@
 <!-- GitHub profile README. Section titles are centered outside collapsible panels. The original expanded/collapsed defaults are preserved; add or remove `open` on a <details> tag to change its default state. -->
 
 <!-- SECTION 1: Remove `open` from the <details> tag to collapse this section by default. -->
-<h2 align="center">PandaDev // Development Studio</h2>
+<h2 align="center">PandaDev.io // Development Studio</h2>
 
 <details >
 <summary>Show / Hide PandaDev</summary>
@@ -72,7 +72,7 @@
 <!-- SECTION 2: Remove `open` from the <details> tag to collapse this section by default. -->
 <h2 align="center">Featured Applications // Showcase</h2>
 
-<details >
+<details open>
 <summary>Show / Hide Featured Applications</summary>
 
 
@@ -85,7 +85,15 @@
 <!-- Two-column GitHub-compatible application showcase. -->
 <table>
 <tbody>
-
+<tr>
+<td colspan="2" align="center" valign="top"><a href="https://cinevanta.ai"><img src="assets/cinevanta.png" alt="Cinevanta.ai creative studio" width="100%"></a></td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top"><h3 align="center">Cinevanta.ai</h3>AI-powered creative studio for generating, editing, branding, and exporting videos, images, and voice-overs</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Cinevanta.ai"></a></td>
+</tr>
 <tr>
 <td align="center" valign="top"><a href="https://vulnhawk.app"><img src="./assets/VulnHawk_Demo_img.png" alt="VulnHawk security dashboard" width="100%"></a></td>
 <td align="center" valign="top"><a href="https://www.gamehubjs.com/"><img src="assets/GameHubJS_Demo.png" alt="GameHubJS games dashboard" width="100%"></a></td>
