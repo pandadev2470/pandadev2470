@@ -82,36 +82,47 @@
 
 </div>
 
-<!-- Two-column GitHub-compatible application showcase. -->
-<table>
+<!-- Two-column GitHub-compatible application showcase with a full-width top feature and distinct column separation. -->
+<table width="100%">
+<thead>
+<tr>
+<th colspan="3" align="center">🎬 Featured Release &nbsp;|&nbsp; Cinevanta.ai</th>
+</tr>
+</thead>
 <tbody>
 <tr>
-<td colspan="2" align="center" valign="top"><a href="https://cinevanta.ai"><img src="assets/cinevanta.png" alt="Cinevanta.ai creative studio" width="100%"></a></td>
+<td colspan="3" align="center" valign="top"><h3 align="center">Cinevanta.ai</h3>AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top"><h3 align="center">Cinevanta.ai</h3>AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
+<td colspan="3" align="center" valign="top"><a href="https://cinevanta.ai"><img src="assets/cinevanta.png" alt="Cinevanta.ai creative studio" width="48%"></a></td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Cinevanta.ai"></a></td>
+<td colspan="3" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Cinevanta.ai"></a></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• AI Video, AI Image, AI Voice &amp; AI Music studios with AI Director shot planning and 350+ prompt ideas<br>• Multi-track video editor with Fix with AI, animated captions, NLE/EDL export &amp; CSV batch versions<br>• Quick tools (Smart Clipper, Remove silences, Split into scenes, Translate &amp; dub) plus Brand Kits, Client Reviews &amp; Creator Hub<br>• Credit packs with live quotes, MFA, OAuth login &amp; super-admin Control Center<br><br><strong>Stack:</strong> Python, Alembic, React, Node.js, FFmpeg, PostgreSQL, Redis, Cloudflare R2, S3 Storage, OpenRouter, Stripe, Render</td>
+<td colspan="3" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• AI Video, AI Image, AI Voice &amp; AI Music studios with AI Director shot planning and 350+ prompt ideas<br>• Multi-track video editor with Fix with AI, animated captions, NLE/EDL export &amp; CSV batch versions<br>• Quick tools (Smart Clipper, Remove silences, Split into scenes, Translate &amp; dub) plus Brand Kits, Client Reviews &amp; Creator Hub<br>• Credit packs with live quotes, MFA, OAuth login &amp; super-admin Control Center<br><br><strong>Stack:</strong> Python, Alembic, React, Node.js, FFmpeg, PostgreSQL, Redis, Cloudflare R2, S3 Storage, OpenRouter, Stripe, Render</td>
 </tr>
 <tr>
-<td align="center" valign="top"><a href="https://vulnhawk.app"><img src="./assets/VulnHawk_Demo_img.png" alt="VulnHawk security dashboard" width="100%"></a></td>
-<td align="center" valign="top"><a href="https://www.gamehubjs.com/"><img src="assets/GameHubJS_Demo.png" alt="GameHubJS games dashboard" width="100%"></a></td>
+<th width="48%" align="center">🛡️ Security Platform &nbsp;|&nbsp; VulnHawk</th>
+<th width="4%" align="center">&nbsp;</th>
+<th width="48%" align="center">🎮 Gaming Platform &nbsp;|&nbsp; GameHubJS</th>
 </tr>
 <tr>
-<td align="center" valign="top"><h3 align="center">VulnHawk</h3>Web security scanning, repository audits &amp; monitoring</td>
-<td align="center" valign="top"><h3 align="center">GameHubJS</h3>Free browser games &amp; community features</td>
+<td width="48%" align="center" valign="top"><h3 align="center">VulnHawk</h3>Web security scanning, repository audits &amp; monitoring</td>
+<td width="4%" rowspan="4" align="center" valign="middle">│<br>│<br>│<br>│<br>│<br>│<br>│<br>│<br>│<br>│<br>│<br>│<br>│<br>│<br>│<br>│</td>
+<td width="48%" align="center" valign="top"><h3 align="center">GameHubJS</h3>Free browser games &amp; community features</td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch VulnHawk"></a></td>
-<td width="50%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch GameHubJS"></a></td>
+<td width="48%" align="center" valign="top"><a href="https://vulnhawk.app"><img src="./assets/VulnHawk_Demo_img.png" alt="VulnHawk security dashboard" width="100%"></a></td>
+<td width="48%" align="center" valign="top"><a href="https://www.gamehubjs.com/"><img src="assets/GameHubJS_Demo.png" alt="GameHubJS games dashboard" width="100%"></a></td>
 </tr>
 <tr>
-<td valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• 83 security checks; OWASP Top 10:2025<br>• GitHub audits, scan comparisons &amp; compliance mapping<br>• Seven report formats, scheduled scans &amp; SSL/uptime alerts<br>• MFA, PWA &amp; worker monitoring<br><br><strong>Stack:</strong> Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite, Jinja2, Tailwind, APScheduler, Stripe, Resend, Render</td>
-<td valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• 60+ browser games with leaderboards &amp; achievements<br>• Google OAuth, 2FA, chat &amp; tournaments<br>• Favorites, administration &amp; donations<br>• Six languages, RTL &amp; PWA<br><br><strong>Stack:</strong> Python, Flask, Jinja2, SQLAlchemy, PostgreSQL, SQLite, SocketIO, Redis, Canvas, Three.js, Stripe, Resend</td>
+<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch VulnHawk"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch GameHubJS"></a></td>
+</tr>
+<tr>
+<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• 83 security checks; OWASP Top 10:2025<br>• GitHub audits, scan comparisons &amp; compliance mapping<br>• Seven report formats, scheduled scans &amp; SSL/uptime alerts<br>• MFA, PWA &amp; worker monitoring<br><br><strong>Stack:</strong> Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite, Jinja2, Tailwind, APScheduler, Stripe, Resend, Render</td>
+<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• 60+ browser games with leaderboards &amp; achievements<br>• Google OAuth, 2FA, chat &amp; tournaments<br>• Favorites, administration &amp; donations<br>• Six languages, RTL &amp; PWA<br><br><strong>Stack:</strong> Python, Flask, Jinja2, SQLAlchemy, PostgreSQL, SQLite, SocketIO, Redis, Canvas, Three.js, Stripe, Resend</td>
 </tr>
 </tbody>
 </table>
