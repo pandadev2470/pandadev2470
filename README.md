@@ -1,15 +1,27 @@
-<!-- WELCOME: Always visible above the collapsible sections. -->
+<!-- WELCOME: Always visible at the top of the profile README. -->
 <div align="center">
 
-<!-- GitHub strips CSS background styles, so use a hosted gradient SVG banner for reliable rendering. -->
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:07110e,45:073b2a,100:00A878&amp;height=175&amp;section=header&amp;text=Welcome%20to%20PandaDev&amp;fontSize=38&amp;fontColor=ffffff&amp;fontAlignY=43&amp;animation=fadeIn" alt="Welcome to PandaDev" width="100%" />
+<h1 align="center">PandaDev // Software Development Studio</h1>
 
-<!-- Five rotating welcome messages replace the previous static headline. -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Building+Ideas+Into+Digital+Reality.%3BTurning+Vision+Into+Working+Software.%3BCreating+Smarter+Digital+Experiences.%3BEngineering+Solutions+That+Make+an+Impact.%3BFrom+Imagination+to+Innovation." alt="PandaDev animated welcome message" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=AI-Powered+Applications%3BFull-Stack+Development%3BCustom+Software+Solutions%3BSaaS+%26+Mobile+Development%3BAutomation+%26+Integration" alt="PandaDev animated highlights" width="100%" />
+
+<p><strong>CUSTOM WEB APPLICATIONS &amp; SOFTWARE DEVELOPMENT</strong></p>
 
 <img src="https://img.shields.io/badge/Software-Development-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Software Development" />
 <img src="https://img.shields.io/badge/AI_%26-Automation-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="AI and Automation" />
 <img src="https://img.shields.io/badge/Developer-Tools-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Developer Tools" />
+
+<br /><br />
+
+<a href="https://www.pandadevhub.com/"><img src="https://img.shields.io/badge/VISIT-PandaDev-07110e?style=for-the-badge&logo=googlechrome&logoColor=00ff9d" alt="Visit PandaDev" /></a>
+<img src="https://img.shields.io/badge/CUSTOM-Software_Solutions-07110e?style=for-the-badge&logoColor=00ff9d" alt="Custom software solutions" />
+<img src="https://img.shields.io/badge/WEB-Development-07110e?style=for-the-badge&logoColor=00ff9d" alt="Web development" />
+
+<br /><br />
+
+<a href="https://www.pandadevhub.com/">
+  <img src="assets/pandadev.png" alt="PandaDev development studio website preview" width="100%" />
+</a>
 
 <!-- Keep the green heading visible: the SVG loops rather than disappearing after one animation. -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=1800&amp;pause=60000&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=42&amp;repeat=true&amp;cursor=false&amp;lines=Let%27s+Connect" alt="Let's Connect" width="620" />
@@ -36,38 +48,6 @@
 
 ---
 
-<!-- GitHub profile README. Section titles are centered outside collapsible panels. The original expanded/collapsed defaults are preserved; add or remove `open` on a <details> tag to change its default state. -->
-
-<!-- SECTION 1: Remove `open` from the <details> tag to collapse this section by default. -->
-<h2 align="center">PandaDev.io // Development Studio</h2>
-
-<details >
-<summary>Show / Hide PandaDev</summary>
-
-<div align="center">
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=AI-Powered+Applications%3BFull-Stack+Development%3BCustom+Software+Solutions%3BSaaS+%26+Mobile+Development%3BAutomation+%26+Integration" alt="PandaDev animated highlights" width="100%" />
-
-</div>
-
-**CUSTOM WEB APPLICATIONS & SOFTWARE DEVELOPMENT**
-
-<a href="https://www.pandadevhub.com/"><img src="https://img.shields.io/badge/VISIT-PandaDev-07110e?style=for-the-badge&logo=googlechrome&logoColor=00ff9d" alt="Visit PandaDev" /></a>
-<img src="https://img.shields.io/badge/CUSTOM-Software_Solutions-07110e?style=for-the-badge&logoColor=00ff9d" alt="Custom software solutions" />
-<img src="https://img.shields.io/badge/WEB-Development-07110e?style=for-the-badge&logoColor=00ff9d" alt="Web development" />
-
-<a href="https://www.pandadevhub.com/">
-  <img src="assets/pandadev.png" alt="PandaDev development studio website preview" width="100%" />
-</a>
-
-</div>
-
-</details>
-
----
-
 <!-- SECTION 2: Remove `open` from the <details> tag to collapse this section by default. -->
 <h2 align="center">Featured Applications // Showcase</h2>
 
@@ -80,13 +60,13 @@
 
 </div>
 
-<!-- Two-column GitHub-compatible application showcase with compact brand logos. -->
+<!-- Two-column GitHub-compatible application showcase. -->
 <table>
 <tbody>
 <tr>
-<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai" width="300"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai logo" width="280"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints.com" width="300"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints.com logo" width="280"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="top">AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
@@ -104,9 +84,9 @@
 <td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• Custom SLA resin prints from uploaded photos or STL/OBJ/3MF files (up to 100 MB) with magic-byte validation<br>• Design with AI text-to-3D previews, interactive 3D viewer, and ready-to-ship gallery with cart &amp; STL downloads<br>• Admin approval queue, live costs &amp; margins calculator, QR walk-in promos, and referral credits<br>• Embedded Stripe Payment Element, Stripe Tax, Resend notifications, and Shippo/EasyPost tracking<br><br><strong>Stack:</strong> Python, Flask, SQLAlchemy, Alembic, PostgreSQL, SQLite, Jinja2, Tailwind CSS, ApexCharts, Stripe, Resend, Cloudflare R2, Render</td>
 </tr>
 <tr>
-<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk.app" width="300"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk.app logo" width="280"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS.com" width="300"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS.com logo" width="280"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="top">Web security scanning, repository audits &amp; monitoring</td>
