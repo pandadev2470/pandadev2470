@@ -1,47 +1,45 @@
 <!-- WELCOME: Always visible above the collapsible sections. -->
 <div align="center">
 
-<h1 align="center">PandaDev // Software Development Studio</h1>
+<h1>PandaDev // Software Development Studio</h1>
 
-<p align="center">
-  <strong>CUSTOM WEB APPLICATIONS &amp; SOFTWARE DEVELOPMENT</strong>
-</p>
+<p><strong>CUSTOM WEB APPLICATIONS &amp; SOFTWARE DEVELOPMENT</strong></p>
 
-<!-- Primary Focus Badges -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=AI-Powered+Applications%3BFull-Stack+Development%3BCustom+Software+Solutions%3BSaaS+%26+Mobile+Development%3BAutomation+%26+Integration" alt="PandaDev animated highlights" width="100%" />
+
+<!-- Grouped specialty pills -->
 <p align="center">
   <img src="https://img.shields.io/badge/Software-Development-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Software Development" />&nbsp;
   <img src="https://img.shields.io/badge/AI_%26-Automation-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="AI and Automation" />&nbsp;
   <img src="https://img.shields.io/badge/Developer-Tools-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Developer Tools" />
-  <br />
+</p>
+<p align="center">
   <img src="https://img.shields.io/badge/CUSTOM-Software_Solutions-07110e?style=for-the-badge&amp;logoColor=00ff9d" alt="Custom software solutions" />&nbsp;
   <img src="https://img.shields.io/badge/WEB-Development-07110e?style=for-the-badge&amp;logoColor=00ff9d" alt="Web development" />
 </p>
 
-<!-- Animated Highlights -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=36&amp;lines=AI-Powered+Applications%3BFull-Stack+Development%3BCustom+Software+Solutions%3BSaaS+%26+Mobile+Development%3BAutomation+%26+Integration" alt="PandaDev animated highlights" width="760" />
-
-<!-- Primary Studio CTAs -->
+<!-- Primary website CTAs -->
 <p align="center">
-  <a href="https://pandadevhub.com/"><img src="https://img.shields.io/badge/Explore-PandaDev-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Visit PandaDev website" height="30" /></a>&nbsp;&nbsp;
+  <a href="https://pandadevhub.com/"><img src="https://img.shields.io/badge/Explore-PandaDev-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Explore PandaDev website" height="30" /></a>&nbsp;&nbsp;
   <a href="https://www.pandadevhub.com/"><img src="https://img.shields.io/badge/VISIT-PandaDev-07110e?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=00ff9d" alt="Visit PandaDev" height="30" /></a>
 </p>
 
-<!-- Studio Preview -->
-<p align="center">
-  <a href="https://www.pandadevhub.com/">
-    <img src="assets/pandadev.png" alt="PandaDev development studio website preview" width="100%" />
-  </a>
-</p>
+<a href="https://www.pandadevhub.com/">
+  <img src="assets/pandadev.png" alt="PandaDev development studio website preview" width="100%" />
+</a>
 
-<!-- Social & Community Links -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=1800&amp;pause=60000&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=36&amp;repeat=true&amp;cursor=false&amp;lines=Let%27s+Connect" alt="Let's Connect" width="620" />
+<br />
+
+<!-- Social & community links -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=1800&amp;pause=60000&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=42&amp;repeat=true&amp;cursor=false&amp;lines=Let%27s+Connect" alt="Let's Connect" width="620" />
 
 <p align="center">
   <a href="https://x.com/pandadev2470"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" height="28" /></a>&nbsp;&nbsp;
   <a href="https://github.com/pandadev2470"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" height="28" /></a>&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" height="28" />&nbsp;&nbsp;
   <a href="https://www.instagram.com/pandadev2470/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" height="28" /></a>
-  <br />
+</p>
+<p align="center">
   <a href="https://www.reddit.com/user/pandadev2470/"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&amp;logo=reddit&amp;logoColor=white" alt="Reddit" height="28" /></a>&nbsp;&nbsp;
   <a href="https://dev.to/pandadev2470"><img src="https://img.shields.io/badge/DEV-111111?style=for-the-badge&amp;logo=devdotto&amp;logoColor=white" alt="DEV" height="28" /></a>&nbsp;&nbsp;
   <a href="https://news.ycombinator.com/user?id=Pandadev2470"><img src="https://img.shields.io/badge/Hacker_News-FF6600?style=for-the-badge&amp;logo=ycombinator&amp;logoColor=white" alt="Hacker News" height="28" /></a>&nbsp;&nbsp;
@@ -54,6 +52,8 @@
 
 ---
 
+<!-- GitHub profile README. Section titles are centered outside collapsible panels. The original expanded/collapsed defaults are preserved; add or remove `open` on a <details> tag to change its default state. -->
+
 <!-- SECTION 2: Remove `open` from the <details> tag to collapse this section by default. -->
 <h2 align="center">Featured Applications // Showcase</h2>
 
@@ -62,52 +62,52 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Software+Built+for+Real+Problems%3BIntelligent+Digital+Experiences%3BSecure+%26+Scalable+Applications%3BInnovative+Web+Platforms%3BTurning+Concepts+Into+Products" alt="Featured Applications animated highlights" width="760" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Software+Built+for+Real+Problems%3BIntelligent+Digital+Experiences%3BSecure+%26+Scalable+Applications%3BInnovative+Web+Platforms%3BTurning+Concepts+Into+Products" alt="Featured Applications animated highlights" width="100%" />
 
 </div>
 
-<!-- Two-column GitHub-compatible application showcase. -->
+<!-- Two-column GitHub-compatible application showcase. Top row: Cinevanta.ai & VulnHawk. Bottom row: GameHubJS & Panda3DPrints. -->
 <table>
 <tbody>
 <tr>
-<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai" width="320"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai creative studio" width="320"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints.com" width="320"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk security scanner" width="320"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="top">AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="top">Custom resin 3D printing shop, AI 3D design &amp; ready-to-ship catalog</td>
+<td width="48%" align="center" valign="top">Web vulnerability scanner, continuous monitor &amp; browser security toolbox</td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Cinevanta.ai"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Panda3DPrints"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch VulnHawk"></a></td>
 </tr>
 <tr>
 <td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• AI Video, AI Image, AI Voice &amp; AI Music studios with AI Director shot planning and 350+ prompt ideas<br>• Multi-track video editor with Fix with AI, animated captions, NLE/EDL export &amp; CSV batch versions<br>• Quick tools (Smart Clipper, Remove silences, Split into scenes, Translate &amp; dub) plus Brand Kits, Client Reviews &amp; Creator Hub<br>• Credit packs with live quotes, MFA, OAuth login &amp; super-admin Control Center<br><br><strong>Stack:</strong> Python, Alembic, React, Node.js, FFmpeg, PostgreSQL, Redis, Cloudflare R2, S3 Storage, OpenRouter, Stripe, Render</td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• Custom SLA resin prints from uploaded photos or STL/OBJ/3MF files (up to 100 MB) with magic-byte validation<br>• Design with AI text-to-3D previews, interactive 3D viewer, and ready-to-ship gallery with cart &amp; STL downloads<br>• Admin approval queue, live costs &amp; margins calculator, QR walk-in promos, and referral credits<br>• Embedded Stripe Payment Element, Stripe Tax, Resend notifications, and Shippo/EasyPost tracking<br><br><strong>Stack:</strong> Python, Flask, SQLAlchemy, Alembic, PostgreSQL, SQLite, Jinja2, Tailwind CSS, ApexCharts, Stripe, Resend, Cloudflare R2, Render</td>
+<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• 122 security checks across OWASP Top 10:2025, AI-app secret &amp; prompt exposure, accessibility, and Domain/DNS intelligence<br>• Confirmed vs. Needs review confidence tags, CWE &amp; compliance mapping, CISA KEV + NVD CVE matching, and explicit &ldquo;What wasn&rsquo;t tested&rdquo; lists<br>• Public GitHub repository audits, scan comparisons, 7 report export formats (PDF, XLSX, HTML, MD, CSV, JSON, SARIF), and SSL/uptime alerts<br>• Free browser-local Toolbox (JWT Inspector, Password/Passphrase Generator, File &amp; ZIP Inspectors), MFA, PWA &amp; worker monitoring<br><br><strong>Stack:</strong> Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite, Jinja2, Tailwind, APScheduler, Stripe, Resend, Render</td>
 </tr>
 <tr>
-<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk.app" width="320"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS browser arcade" width="320"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS.com" width="320"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints 3D printing store" width="320"></a></td>
 </tr>
 <tr>
-<td width="48%" align="center" valign="top">Web security scanning, repository audits &amp; monitoring</td>
+<td width="48%" align="center" valign="top">Free instant-play 2D &amp; 3D browser arcade with tournaments, leaderboards &amp; live chat</td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="top">Free browser games &amp; community features</td>
+<td width="48%" align="center" valign="top">Custom resin 3D printing shop, AI 3D design &amp; ready-to-ship catalog</td>
 </tr>
 <tr>
-<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch VulnHawk"></a></td>
-<td width="4%" align="center" valign="middle">&nbsp;</td>
 <td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch GameHubJS"></a></td>
+<td width="4%" align="center" valign="middle">&nbsp;</td>
+<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Panda3DPrints"></a></td>
 </tr>
 <tr>
-<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• 83 security checks; OWASP Top 10:2025<br>• GitHub audits, scan comparisons &amp; compliance mapping<br>• Seven report formats, scheduled scans &amp; SSL/uptime alerts<br>• MFA, PWA &amp; worker monitoring<br><br><strong>Stack:</strong> Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite, Jinja2, Tailwind, APScheduler, Stripe, Resend, Render</td>
+<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• 100 active 2D &amp; 3D browser games (Three.js &amp; Canvas) with instant guest play, zero downloads, and mobile touch controls<br>• Global and per-game leaderboards, rotating daily challenges, weekly tournaments with cosmetic titles, and 100 achievements<br>• Real-time Socket.IO public, private, and game-specific chat rooms, personal game libraries, and per-run hint system<br>• Google OAuth, 2FA, 6 languages with Arabic &amp; Hebrew RTL support, installable PWA, and admin moderation tools<br><br><strong>Stack:</strong> Python, Flask, Jinja2, SQLAlchemy, PostgreSQL, SQLite, SocketIO, Redis, Canvas, Three.js, Stripe, Resend</td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• 60+ browser games with leaderboards &amp; achievements<br>• Google OAuth, 2FA, chat &amp; tournaments<br>• Favorites, administration &amp; donations<br>• Six languages, RTL &amp; PWA<br><br><strong>Stack:</strong> Python, Flask, Jinja2, SQLAlchemy, PostgreSQL, SQLite, SocketIO, Redis, Canvas, Three.js, Stripe, Resend</td>
+<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• Custom SLA resin prints from uploaded photos or STL/OBJ/3MF files (up to 100 MB) with magic-byte validation<br>• Design with AI text-to-3D previews, interactive 3D viewer, and ready-to-ship gallery with cart &amp; STL downloads<br>• Admin approval queue, live costs &amp; margins calculator, QR walk-in promos, and referral credits<br>• Embedded Stripe Payment Element, Stripe Tax, Resend notifications, and Shippo/EasyPost tracking<br><br><strong>Stack:</strong> Python, Flask, SQLAlchemy, Alembic, PostgreSQL, SQLite, Jinja2, Tailwind CSS, ApexCharts, Stripe, Resend, Cloudflare R2, Render</td>
 </tr>
 </tbody>
 </table>
@@ -124,7 +124,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Powerful+Tools.+Simple+Experience.%3BWork+Smarter.+Build+Faster.%3BExplore.+Create.+Innovate.%3BSimplifying+Everyday+Workflows%3BFree+Tools+for+Curious+Minds" alt="Featured Tools animated highlights" width="760" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Powerful+Tools.+Simple+Experience.%3BWork+Smarter.+Build+Faster.%3BExplore.+Create.+Innovate.%3BSimplifying+Everyday+Workflows%3BFree+Tools+for+Curious+Minds" alt="Featured Tools animated highlights" width="100%" />
 
 </div>
 
@@ -176,7 +176,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Modern+Development+Technologies%3BFrom+Frontend+to+Infrastructure%3BBuilding+Secure+%26+Scalable+Systems%3BCloud%2C+Data+%26+AI+Engineering%3BBuild.+Test.+Deploy.+Improve." alt="Toolbox animated highlights" width="760" />
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Modern+Development+Technologies%3BFrom+Frontend+to+Infrastructure%3BBuilding+Secure+%26+Scalable+Systems%3BCloud%2C+Data+%26+AI+Engineering%3BBuild.+Test.+Deploy.+Improve." alt="Toolbox animated highlights" width="100%" />
+
+</div>
 
 </div>
 
