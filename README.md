@@ -3,8 +3,6 @@
 
 <h1 align="center">PandaDev // Software Development Studio</h1>
 
-<p><strong>CUSTOM WEB APPLICATIONS &amp; SOFTWARE DEVELOPMENT</strong></p>
-
 <!-- Keep the green heading visible: the SVG loops rather than disappearing after one animation. -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=1800&amp;pause=60000&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=42&amp;repeat=true&amp;cursor=false&amp;lines=Let%27s+Connect" alt="Let's Connect" width="620" />
 
@@ -13,15 +11,16 @@
 <a href="https://x.com/pandadev2470"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" height="28" /></a>&nbsp;&nbsp;
 <a href="https://github.com/pandadev2470"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" height="28" /></a>&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" height="28" />&nbsp;&nbsp;
-<a href="https://www.instagram.com/pandadev2470/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" height="28" /></a>
+<a href="https://www.instagram.com/pandadev2470/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" height="28" /></a>&nbsp;&nbsp;
 </p>
 <p align="center">
 <a href="https://www.reddit.com/user/pandadev2470/"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&amp;logo=reddit&amp;logoColor=white" alt="Reddit" height="28" /></a>&nbsp;&nbsp;
 <a href="https://dev.to/pandadev2470"><img src="https://img.shields.io/badge/DEV-111111?style=for-the-badge&amp;logo=devdotto&amp;logoColor=white" alt="DEV" height="28" /></a>&nbsp;&nbsp;
 <a href="https://news.ycombinator.com/user?id=Pandadev2470"><img src="https://img.shields.io/badge/Hacker_News-FF6600?style=for-the-badge&amp;logo=ycombinator&amp;logoColor=white" alt="Hacker News" height="28" /></a>&nbsp;&nbsp;
 <a href="https://www.tiktok.com/@pandadev2470"><img src="https://img.shields.io/badge/TikTok-111111?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" height="28" /></a>&nbsp;&nbsp;
-<a href="https://pandadev2470.itch.io/"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&amp;logo=itchdotio&amp;logoColor=white" alt="itch.io" height="28" /></a>
+<a href="https://pandadev2470.itch.io/"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&amp;logo=itchdotio&amp;logoColor=white" alt="itch.io" height="28" /></a>&nbsp;&nbsp;
 </p>
+<!-- LinkedIn badge intentionally has no link until the exact profile URL is provided. Instagram assumes @pandadev2470; verify that account before publishing. -->
 
 <a href="https://pandadev.io/">
   <img src="assets/pandadev.png" alt="PandaDev development studio website preview" width="100%" />
@@ -36,7 +35,9 @@
 
 ---
 
-<!-- SECTION 2: Remove `open` from the <details> tag to collapse this section by default. -->
+<!-- GitHub profile README. Section titles are centered outside collapsible panels. -->
+
+<!-- SECTION 1: Remove `open` from the <details> tag to collapse this section by default. -->
 <h1 align="center">Featured Applications // Showcase</h1>
 
 <details open>
@@ -52,9 +53,9 @@
 <table>
 <tbody>
 <tr>
-<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai creative studio" width="280"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk.app" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk security scanner" width="280"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="top">AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
@@ -64,17 +65,17 @@
 <tr>
 <td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Cinevanta.ai"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="4%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch VulnHawk"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch VulnHawk"></a></td>
 </tr>
 <tr>
-<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• AI Video, AI Image, AI Voice &amp; AI Music studios with AI Director shot planning and 350+ prompt ideas<br>• Multi-track video editor with Fix with AI, animated captions, NLE/EDL export &amp; CSV batch versions<br>• Quick tools (Smart Clipper, Remove silences, Split into scenes, Translate &amp; dub) plus Brand Kits, Client Reviews &amp; Creator Hub<br>• Credit packs with live quotes, MFA, OAuth login &amp; super-admin Control Center<br><br><br><strong>Stack:</strong> Python, Alembic, React, Node.js, FFmpeg, PostgreSQL, Redis, Cloudflare R2, S3 Storage, OpenRouter, Stripe, Render</td>
+<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• AI Video, AI Image, AI Voice &amp; AI Music studios with AI Director shot planning and 350+ prompt ideas<br>• Ad Maker &amp; Product Assembly workflows to pair product assets with talent and scene references<br>• Multi-track video editor with Fix with AI, animated captions, NLE/EDL export &amp; CSV batch versions<br>• Quick tools (Smart Clipper, Remove silences, Split into scenes, Translate &amp; dub) plus Brand Kits, Client Reviews &amp; Creator Hub<br>• Pay-as-you-go credit packs with upfront pricing, automatic failure refunds, MFA &amp; OAuth login<br><br><br><strong>Stack:</strong> Python, Alembic, React, Node.js, FFmpeg, PostgreSQL, Redis, Cloudflare R2, S3 Storage, OpenRouter, Stripe, Render</td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
 <td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• 122 security checks across OWASP Top 10:2025, AI-app secret &amp; prompt exposure, accessibility, and Domain/DNS intelligence<br>• Confirmed vs. Needs review confidence tags, CWE &amp; compliance mapping, CISA KEV + NVD CVE matching, and explicit "What wasn't tested" lists<br>• Public GitHub repository audits, scan comparisons, 7 report export formats (PDF, XLSX, HTML, MD, CSV, JSON, SARIF), and SSL/uptime alerts<br>• Free browser-local Toolbox (JWT Inspector, Password/Passphrase Generator, File &amp; ZIP Inspectors), MFA, PWA &amp; worker monitoring<br><br><br><strong>Stack:</strong> Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite, Jinja2, Tailwind, APScheduler, Stripe, Resend, Render</td>
 </tr>
 <tr>
-<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS.com" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS browser games" width="280"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints.com" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints 3D printing store" width="280"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="top">Free instant-play 2D &amp; 3D browser arcade with tournaments, leaderboards &amp; live chat</td>
@@ -147,35 +148,52 @@
 <details open>
 <summary>Show / Hide Toolbox</summary>
 
+<div align="center">
+
 <h3 align="center">💻 Languages</h3>
 
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-
+</p>
+<p align="center">
   <img src="https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" /> <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" /> <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+</p>
 
 <h3 align="center">🎨 Frontend & Development Tools</h3>
 
+<p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=222222" alt="React" /> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" />
-
+</p>
+<p align="center">
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
 
 <h3 align="center">🗄️ Backend & Databases</h3>
 
+<p align="center">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-FFFFFF?style=for-the-badge&logo=express&logoColor=222222" alt="Express.js" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
-
+</p>
+<p align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/SSMS-0078D4?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SSMS" />
+</p>
 
 <h3 align="center">☁️ Cloud, Mobile & Infrastructure</h3>
 
+<p align="center">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" /> <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" /> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" /> <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=222222" alt="Android" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=222222" alt="Linux" />
-
+</p>
+<p align="center">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" /> <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" /> <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" /> <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+</p>
 
 <h3 align="center">🤖 AI, Data & Other Tools</h3>
 
+<p align="center">
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" /> <img src="https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude AI" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-
+</p>
+<p align="center">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
 
 </div>
 
@@ -183,7 +201,7 @@
 
 ---
 
-<h1 align="center">GitHub // Activity &amp; Consistency</h1>
+<h1 align="center">GitHub // Activity & Consistency</h1>
 
 <details open>
 <summary>Show / Hide GitHub</summary>
@@ -192,13 +210,17 @@
   <img src="https://komarev.com/ghpvc/?username=pandadev2470&label=PROFILE%20VIEWS&color=00ff9d&style=for-the-badge" alt="PandaDev GitHub profile views counter" />
 </div>
 
-<a href="https://github.com/pandadev2470">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=pandadev2470&theme=dark&hide_border=true&background=0d1117&ring=00ff9d&fire=00ff9d&currStreakLabel=00ff9d&sideLabels=e6fff5&dates=9ab8ac" alt="PandaDev GitHub commit streak" />
-</a>
+<p align="center">
+  <a href="https://github.com/pandadev2470">
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=pandadev2470&theme=dark&hide_border=true&background=0d1117&ring=00ff9d&fire=00ff9d&currStreakLabel=00ff9d&sideLabels=e6fff5&dates=9ab8ac" alt="PandaDev GitHub commit streak" />
+  </a>
+</p>
 
-<a href="https://github.com/Platane/snk" title="Set up the contribution snake animation">
-  <img src="https://raw.githubusercontent.com/pandadev2470/pandadev2470/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake game (requires the contribution-snake workflow to be configured)" width="100%" />
-</a>
+<p align="center">
+  <a href="https://github.com/Platane/snk" title="Set up the contribution snake animation">
+    <img src="https://raw.githubusercontent.com/pandadev2470/pandadev2470/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake game (requires the contribution-snake workflow to be configured)" width="100%" />
+  </a>
+</p>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00ff9d,50:073b2a,100:07110e&height=3&section=footer" width="100%" alt="" />
