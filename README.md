@@ -80,18 +80,18 @@
 
 </div>
 
-<!-- Two-column GitHub-compatible application showcase with compact horizontal logos. -->
+<!-- Two-column GitHub-compatible application showcase with compact brand logos. -->
 <table>
 <tbody>
+<tr>
+<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai" width="300"></a></td>
+<td width="4%" align="center" valign="middle">&nbsp;</td>
+<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints.com" width="300"></a></td>
+</tr>
 <tr>
 <td width="48%" align="center" valign="top">AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
 <td width="48%" align="center" valign="top">Custom resin 3D printing shop, AI 3D design &amp; ready-to-ship catalog</td>
-</tr>
-<tr>
-<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai logo" width="280"></a></td>
-<td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints.com logo" width="280"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Cinevanta.ai"></a></td>
@@ -104,14 +104,14 @@
 <td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• Custom SLA resin prints from uploaded photos or STL/OBJ/3MF files (up to 100 MB) with magic-byte validation<br>• Design with AI text-to-3D previews, interactive 3D viewer, and ready-to-ship gallery with cart &amp; STL downloads<br>• Admin approval queue, live costs &amp; margins calculator, QR walk-in promos, and referral credits<br>• Embedded Stripe Payment Element, Stripe Tax, Resend notifications, and Shippo/EasyPost tracking<br><br><strong>Stack:</strong> Python, Flask, SQLAlchemy, Alembic, PostgreSQL, SQLite, Jinja2, Tailwind CSS, ApexCharts, Stripe, Resend, Cloudflare R2, Render</td>
 </tr>
 <tr>
+<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk.app" width="300"></a></td>
+<td width="4%" align="center" valign="middle">&nbsp;</td>
+<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS.com" width="300"></a></td>
+</tr>
+<tr>
 <td width="48%" align="center" valign="top">Web security scanning, repository audits &amp; monitoring</td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
 <td width="48%" align="center" valign="top">Free browser games &amp; community features</td>
-</tr>
-<tr>
-<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk.app logo" width="280"></a></td>
-<td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS.com logo" width="280"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch VulnHawk"></a></td>
