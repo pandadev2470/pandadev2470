@@ -80,20 +80,28 @@
 
 </div>
 
-<!-- Two-column GitHub-compatible application showcase with a full-width top feature. -->
+<!-- Two-column GitHub-compatible application showcase. -->
 <table>
 <tbody>
 <tr>
-<td colspan="3" align="center" valign="top"><h3 align="center">Cinevanta.ai</h3>AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
+<td width="48%" align="center" valign="top"><h3 align="center">Cinevanta.ai</h3>AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
+<td width="4%" align="center" valign="middle">&nbsp;</td>
+<td width="48%" align="center" valign="top"><h3 align="center">Panda3DPrints</h3>Custom resin 3D printing shop, AI 3D design &amp; ready-to-ship catalog</td>
 </tr>
 <tr>
-<td colspan="3" align="center" valign="top"><a href="https://cinevanta.ai"><img src="assets/cinevanta.png" alt="Cinevanta.ai creative studio" width="100%" height="340"></a></td>
+<td width="48%" align="center" valign="top"><a href="https://cinevanta.ai"><img src="assets/cinevanta.png" alt="Cinevanta.ai creative studio" width="100%"></a></td>
+<td width="4%" align="center" valign="middle">&nbsp;</td>
+<td width="48%" align="center" valign="top"><a href="https://panda3dprints.com"><img src="assets/panda3dprints.png" alt="Panda3DPrints 3D printing store" width="100%"></a></td>
 </tr>
 <tr>
-<td colspan="3" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Cinevanta.ai"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Cinevanta.ai"></a></td>
+<td width="4%" align="center" valign="middle">&nbsp;</td>
+<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="https://img.shields.io/badge/Launch_App-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Launch Panda3DPrints"></a></td>
 </tr>
 <tr>
-<td colspan="3" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• AI Video, AI Image, AI Voice &amp; AI Music studios with AI Director shot planning and 350+ prompt ideas<br>• Multi-track video editor with Fix with AI, animated captions, NLE/EDL export &amp; CSV batch versions<br>• Quick tools (Smart Clipper, Remove silences, Split into scenes, Translate &amp; dub) plus Brand Kits, Client Reviews &amp; Creator Hub<br>• Credit packs with live quotes, MFA, OAuth login &amp; super-admin Control Center<br><br><strong>Stack:</strong> Python, Alembic, React, Node.js, FFmpeg, PostgreSQL, Redis, Cloudflare R2, S3 Storage, OpenRouter, Stripe, Render</td>
+<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• AI Video, AI Image, AI Voice &amp; AI Music studios with AI Director shot planning and 350+ prompt ideas<br>• Multi-track video editor with Fix with AI, animated captions, NLE/EDL export &amp; CSV batch versions<br>• Quick tools (Smart Clipper, Remove silences, Split into scenes, Translate &amp; dub) plus Brand Kits, Client Reviews &amp; Creator Hub<br>• Credit packs with live quotes, MFA, OAuth login &amp; super-admin Control Center<br><br><strong>Stack:</strong> Python, Alembic, React, Node.js, FFmpeg, PostgreSQL, Redis, Cloudflare R2, S3 Storage, OpenRouter, Stripe, Render</td>
+<td width="4%" align="center" valign="middle">&nbsp;</td>
+<td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• Custom SLA resin prints from uploaded photos or STL/OBJ/3MF files (up to 100 MB) with magic-byte validation<br>• Design with AI text-to-3D previews, interactive 3D viewer, and ready-to-ship gallery with cart &amp; STL downloads<br>• Admin approval queue, live costs &amp; margins calculator, QR walk-in promos, and referral credits<br>• Embedded Stripe Payment Element, Stripe Tax, Resend notifications, and Shippo/EasyPost tracking<br><br><strong>Stack:</strong> Python, Flask, SQLAlchemy, Alembic, PostgreSQL, SQLite, Jinja2, Tailwind CSS, ApexCharts, Stripe, Resend, Cloudflare R2, Render</td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="top"><h3 align="center">VulnHawk</h3>Web security scanning, repository audits &amp; monitoring</td>
