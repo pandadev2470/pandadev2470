@@ -1,27 +1,11 @@
-<!-- WELCOME: Always visible at the top of the profile README. -->
-<div align="center">
-
+<!-- WELCOME: Always visible at the top of the profile. -->
 <h1 align="center">PandaDev // Software Development Studio</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=AI-Powered+Applications%3BFull-Stack+Development%3BCustom+Software+Solutions%3BSaaS+%26+Mobile+Development%3BAutomation+%26+Integration" alt="PandaDev animated highlights" width="100%" />
-
-<p><strong>CUSTOM WEB APPLICATIONS &amp; SOFTWARE DEVELOPMENT</strong></p>
+<div align="center">
 
 <img src="https://img.shields.io/badge/Software-Development-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Software Development" />
 <img src="https://img.shields.io/badge/AI_%26-Automation-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="AI and Automation" />
 <img src="https://img.shields.io/badge/Developer-Tools-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Developer Tools" />
-
-<br /><br />
-
-<a href="https://www.pandadevhub.com/"><img src="https://img.shields.io/badge/VISIT-PandaDev-07110e?style=for-the-badge&logo=googlechrome&logoColor=00ff9d" alt="Visit PandaDev" /></a>
-<img src="https://img.shields.io/badge/CUSTOM-Software_Solutions-07110e?style=for-the-badge&logoColor=00ff9d" alt="Custom software solutions" />
-<img src="https://img.shields.io/badge/WEB-Development-07110e?style=for-the-badge&logoColor=00ff9d" alt="Web development" />
-
-<br /><br />
-
-<a href="https://www.pandadevhub.com/">
-  <img src="assets/pandadev.png" alt="PandaDev development studio website preview" width="100%" />
-</a>
 
 <!-- Keep the green heading visible: the SVG loops rather than disappearing after one animation. -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=1800&amp;pause=60000&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=42&amp;repeat=true&amp;cursor=false&amp;lines=Let%27s+Connect" alt="Let's Connect" width="620" />
@@ -40,9 +24,20 @@
 <a href="https://www.tiktok.com/@pandadev2470"><img src="https://img.shields.io/badge/TikTok-111111?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" height="28" /></a>&nbsp;&nbsp;
 <a href="https://pandadev2470.itch.io/"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&amp;logo=itchdotio&amp;logoColor=white" alt="itch.io" height="28" /></a>&nbsp;&nbsp;
 </p>
-<!-- LinkedIn badge intentionally has no link until the exact profile URL is provided. Instagram assumes @pandadev2470; verify that account before publishing. -->
 
 <p><a href="https://pandadevhub.com/"><img src="https://img.shields.io/badge/Explore-PandaDev-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Visit PandaDev website" /></a></p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=AI-Powered+Applications%3BFull-Stack+Development%3BCustom+Software+Solutions%3BSaaS+%26+Mobile+Development%3BAutomation+%26+Integration" alt="PandaDev animated highlights" width="100%" />
+
+**CUSTOM WEB APPLICATIONS & SOFTWARE DEVELOPMENT**
+
+<a href="https://www.pandadevhub.com/"><img src="https://img.shields.io/badge/VISIT-PandaDev-07110e?style=for-the-badge&logo=googlechrome&logoColor=00ff9d" alt="Visit PandaDev" /></a>
+<img src="https://img.shields.io/badge/CUSTOM-Software_Solutions-07110e?style=for-the-badge&logoColor=00ff9d" alt="Custom software solutions" />
+<img src="https://img.shields.io/badge/WEB-Development-07110e?style=for-the-badge&logoColor=00ff9d" alt="Web development" />
+
+<a href="https://www.pandadevhub.com/">
+  <img src="assets/pandadev.png" alt="PandaDev development studio website preview" width="100%" />
+</a>
 
 </div>
 
@@ -60,13 +55,13 @@
 
 </div>
 
-<!-- Two-column GitHub-compatible application showcase. -->
+<!-- Two-column GitHub-compatible application showcase with compact logos at top, descriptions below, then buttons and highlights. -->
 <table>
 <tbody>
 <tr>
-<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai logo" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai" width="280"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints.com logo" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints.com" width="280"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="top">AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
@@ -84,9 +79,9 @@
 <td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• Custom SLA resin prints from uploaded photos or STL/OBJ/3MF files (up to 100 MB) with magic-byte validation<br>• Design with AI text-to-3D previews, interactive 3D viewer, and ready-to-ship gallery with cart &amp; STL downloads<br>• Admin approval queue, live costs &amp; margins calculator, QR walk-in promos, and referral credits<br>• Embedded Stripe Payment Element, Stripe Tax, Resend notifications, and Shippo/EasyPost tracking<br><br><strong>Stack:</strong> Python, Flask, SQLAlchemy, Alembic, PostgreSQL, SQLite, Jinja2, Tailwind CSS, ApexCharts, Stripe, Resend, Cloudflare R2, Render</td>
 </tr>
 <tr>
-<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk.app logo" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk.app" width="280"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS.com logo" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS.com" width="280"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="top">Web security scanning, repository audits &amp; monitoring</td>
