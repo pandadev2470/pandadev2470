@@ -26,7 +26,8 @@
 
 </div>
 
-<details>
+<!-- SECTION 1.5: Remove `open` from the <details> tag to collapse this section by default. -->
+<details open>
 <summary>Show / Hide PandaDev Studio Preview</summary>
 
 <div align="center">
