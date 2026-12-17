@@ -1,43 +1,54 @@
-<!-- WELCOME: Always visible at the top of the profile. -->
-<h1 align="center">PandaDev // Software Development Studio</h1>
-
+<!-- WELCOME: Always visible above the collapsible sections. -->
 <div align="center">
 
-<img src="https://img.shields.io/badge/Software-Development-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Software Development" />
-<img src="https://img.shields.io/badge/AI_%26-Automation-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="AI and Automation" />
-<img src="https://img.shields.io/badge/Developer-Tools-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Developer Tools" />
+<h1 align="center">PandaDev // Software Development Studio</h1>
 
-<!-- Keep the green heading visible: the SVG loops rather than disappearing after one animation. -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=1800&amp;pause=60000&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=42&amp;repeat=true&amp;cursor=false&amp;lines=Let%27s+Connect" alt="Let's Connect" width="620" />
-
-<!-- Larger, high-contrast branded badges with intentional spacing and line breaks for mobile. -->
 <p align="center">
-<a href="https://x.com/pandadev2470"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" height="28" /></a>&nbsp;&nbsp;
-<a href="https://github.com/pandadev2470"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" height="28" /></a>&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" height="28" />&nbsp;&nbsp;
-<a href="https://www.instagram.com/pandadev2470/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" height="28" /></a>&nbsp;&nbsp;
-</p>
-<p align="center">
-<a href="https://www.reddit.com/user/pandadev2470/"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&amp;logo=reddit&amp;logoColor=white" alt="Reddit" height="28" /></a>&nbsp;&nbsp;
-<a href="https://dev.to/pandadev2470"><img src="https://img.shields.io/badge/DEV-111111?style=for-the-badge&amp;logo=devdotto&amp;logoColor=white" alt="DEV" height="28" /></a>&nbsp;&nbsp;
-<a href="https://news.ycombinator.com/user?id=Pandadev2470"><img src="https://img.shields.io/badge/Hacker_News-FF6600?style=for-the-badge&amp;logo=ycombinator&amp;logoColor=white" alt="Hacker News" height="28" /></a>&nbsp;&nbsp;
-<a href="https://www.tiktok.com/@pandadev2470"><img src="https://img.shields.io/badge/TikTok-111111?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" height="28" /></a>&nbsp;&nbsp;
-<a href="https://pandadev2470.itch.io/"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&amp;logo=itchdotio&amp;logoColor=white" alt="itch.io" height="28" /></a>&nbsp;&nbsp;
+  <strong>CUSTOM WEB APPLICATIONS &amp; SOFTWARE DEVELOPMENT</strong>
 </p>
 
-<p><a href="https://pandadevhub.com/"><img src="https://img.shields.io/badge/Explore-PandaDev-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Visit PandaDev website" /></a></p>
+<!-- Primary Focus Badges -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Software-Development-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Software Development" />&nbsp;
+  <img src="https://img.shields.io/badge/AI_%26-Automation-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="AI and Automation" />&nbsp;
+  <img src="https://img.shields.io/badge/Developer-Tools-07110e?style=for-the-badge&amp;logoColor=00FF9D" alt="Developer Tools" />
+  <br />
+  <img src="https://img.shields.io/badge/CUSTOM-Software_Solutions-07110e?style=for-the-badge&amp;logoColor=00ff9d" alt="Custom software solutions" />&nbsp;
+  <img src="https://img.shields.io/badge/WEB-Development-07110e?style=for-the-badge&amp;logoColor=00ff9d" alt="Web development" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=AI-Powered+Applications%3BFull-Stack+Development%3BCustom+Software+Solutions%3BSaaS+%26+Mobile+Development%3BAutomation+%26+Integration" alt="PandaDev animated highlights" width="100%" />
+<!-- Animated Highlights -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=36&amp;lines=AI-Powered+Applications%3BFull-Stack+Development%3BCustom+Software+Solutions%3BSaaS+%26+Mobile+Development%3BAutomation+%26+Integration" alt="PandaDev animated highlights" width="760" />
 
-**CUSTOM WEB APPLICATIONS & SOFTWARE DEVELOPMENT**
+<!-- Primary Studio CTAs -->
+<p align="center">
+  <a href="https://pandadevhub.com/"><img src="https://img.shields.io/badge/Explore-PandaDev-00DFA2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=07110e" alt="Visit PandaDev website" height="30" /></a>&nbsp;&nbsp;
+  <a href="https://www.pandadevhub.com/"><img src="https://img.shields.io/badge/VISIT-PandaDev-07110e?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=00ff9d" alt="Visit PandaDev" height="30" /></a>
+</p>
 
-<a href="https://www.pandadevhub.com/"><img src="https://img.shields.io/badge/VISIT-PandaDev-07110e?style=for-the-badge&logo=googlechrome&logoColor=00ff9d" alt="Visit PandaDev" /></a>
-<img src="https://img.shields.io/badge/CUSTOM-Software_Solutions-07110e?style=for-the-badge&logoColor=00ff9d" alt="Custom software solutions" />
-<img src="https://img.shields.io/badge/WEB-Development-07110e?style=for-the-badge&logoColor=00ff9d" alt="Web development" />
+<!-- Studio Preview -->
+<p align="center">
+  <a href="https://www.pandadevhub.com/">
+    <img src="assets/pandadev.png" alt="PandaDev development studio website preview" width="100%" />
+  </a>
+</p>
 
-<a href="https://www.pandadevhub.com/">
-  <img src="assets/pandadev.png" alt="PandaDev development studio website preview" width="100%" />
-</a>
+<!-- Social & Community Links -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=1800&amp;pause=60000&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=36&amp;repeat=true&amp;cursor=false&amp;lines=Let%27s+Connect" alt="Let's Connect" width="620" />
+
+<p align="center">
+  <a href="https://x.com/pandadev2470"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/pandadev2470"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" height="28" /></a>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" height="28" />&nbsp;&nbsp;
+  <a href="https://www.instagram.com/pandadev2470/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" height="28" /></a>
+  <br />
+  <a href="https://www.reddit.com/user/pandadev2470/"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&amp;logo=reddit&amp;logoColor=white" alt="Reddit" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://dev.to/pandadev2470"><img src="https://img.shields.io/badge/DEV-111111?style=for-the-badge&amp;logo=devdotto&amp;logoColor=white" alt="DEV" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://news.ycombinator.com/user?id=Pandadev2470"><img src="https://img.shields.io/badge/Hacker_News-FF6600?style=for-the-badge&amp;logo=ycombinator&amp;logoColor=white" alt="Hacker News" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@pandadev2470"><img src="https://img.shields.io/badge/TikTok-111111?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://pandadev2470.itch.io/"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&amp;logo=itchdotio&amp;logoColor=white" alt="itch.io" height="28" /></a>
+</p>
+<!-- LinkedIn badge intentionally has no link until the exact profile URL is provided. Instagram assumes @pandadev2470; verify that account before publishing. -->
 
 </div>
 
@@ -51,17 +62,17 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Software+Built+for+Real+Problems%3BIntelligent+Digital+Experiences%3BSecure+%26+Scalable+Applications%3BInnovative+Web+Platforms%3BTurning+Concepts+Into+Products" alt="Featured Applications animated highlights" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Software+Built+for+Real+Problems%3BIntelligent+Digital+Experiences%3BSecure+%26+Scalable+Applications%3BInnovative+Web+Platforms%3BTurning+Concepts+Into+Products" alt="Featured Applications animated highlights" width="760" />
 
 </div>
 
-<!-- Two-column GitHub-compatible application showcase with compact logos at top, descriptions below, then buttons and highlights. -->
+<!-- Two-column GitHub-compatible application showcase. -->
 <table>
 <tbody>
 <tr>
-<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://cinevanta.ai"><img src="assets/cinevanta_logo.png" alt="Cinevanta.ai" width="320"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints.com" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://panda3dprints.com"><img src="assets/panda3dprints_logo.png" alt="Panda3DPrints.com" width="320"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="top">AI-powered creative studio to plan, generate, edit &amp; organize video, image, voice &amp; music</td>
@@ -79,9 +90,9 @@
 <td width="48%" valign="top"><strong>Highlights &amp; Tech Stack</strong><br><br>• Custom SLA resin prints from uploaded photos or STL/OBJ/3MF files (up to 100 MB) with magic-byte validation<br>• Design with AI text-to-3D previews, interactive 3D viewer, and ready-to-ship gallery with cart &amp; STL downloads<br>• Admin approval queue, live costs &amp; margins calculator, QR walk-in promos, and referral credits<br>• Embedded Stripe Payment Element, Stripe Tax, Resend notifications, and Shippo/EasyPost tracking<br><br><strong>Stack:</strong> Python, Flask, SQLAlchemy, Alembic, PostgreSQL, SQLite, Jinja2, Tailwind CSS, ApexCharts, Stripe, Resend, Cloudflare R2, Render</td>
 </tr>
 <tr>
-<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk.app" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://vulnhawk.app"><img src="assets/vulnhawk_logo.png" alt="VulnHawk.app" width="320"></a></td>
 <td width="4%" align="center" valign="middle">&nbsp;</td>
-<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS.com" width="280"></a></td>
+<td width="48%" align="center" valign="middle"><a href="https://www.gamehubjs.com/"><img src="assets/gamehubjs_logo.png" alt="GameHubJS.com" width="320"></a></td>
 </tr>
 <tr>
 <td width="48%" align="center" valign="top">Web security scanning, repository audits &amp; monitoring</td>
@@ -113,7 +124,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Powerful+Tools.+Simple+Experience.%3BWork+Smarter.+Build+Faster.%3BExplore.+Create.+Innovate.%3BSimplifying+Everyday+Workflows%3BFree+Tools+for+Curious+Minds" alt="Featured Tools animated highlights" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Powerful+Tools.+Simple+Experience.%3BWork+Smarter.+Build+Faster.%3BExplore.+Create.+Innovate.%3BSimplifying+Everyday+Workflows%3BFree+Tools+for+Curious+Minds" alt="Featured Tools animated highlights" width="760" />
 
 </div>
 
@@ -165,11 +176,7 @@
 
 <div align="center">
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Modern+Development+Technologies%3BFrom+Frontend+to+Infrastructure%3BBuilding+Secure+%26+Scalable+Systems%3BCloud%2C+Data+%26+AI+Engineering%3BBuild.+Test.+Deploy.+Improve." alt="Toolbox animated highlights" width="100%" />
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=00FF9D&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Modern+Development+Technologies%3BFrom+Frontend+to+Infrastructure%3BBuilding+Secure+%26+Scalable+Systems%3BCloud%2C+Data+%26+AI+Engineering%3BBuild.+Test.+Deploy.+Improve." alt="Toolbox animated highlights" width="760" />
 
 </div>
 
